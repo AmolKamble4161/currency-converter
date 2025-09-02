@@ -8,7 +8,7 @@ A simple currency converter built with **HTML, CSS, and JavaScript**.
 - User-friendly and responsive UI.
 
 ## Demo
-👉 [Live Demo](https://your-username.github.io/currency-converter/)
+👉 [Live Demo](https://amolkamble4161.github.io/currency-converter/)
 
 ## Technologies
 - HTML5
